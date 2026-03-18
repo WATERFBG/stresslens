@@ -1,0 +1,43 @@
+{
+  "approach": "binary_stress",
+  "window_sec": 60,
+  "feature_names": [
+    "eda_mean",
+    "eda_std",
+    "eda_min",
+    "eda_max",
+    "eda_skew",
+    "eda_kurt",
+    "eda_scr_n",
+    "eda_scr_amp",
+    "eda_scr_sum",
+    "eda_diff_mean",
+    "eda_diff_std",
+    "hrv_rmssd",
+    "hrv_sdnn",
+    "hrv_sdsd",
+    "hrv_pnn50",
+    "hrv_pnn20",
+    "hrv_mean_rr",
+    "hrv_cv",
+    "hrv_lf_hf",
+    "hrv_hf_nu",
+    "hrv_tp",
+    "hrv_nbeats",
+    "hrv_range",
+    "temp_mean",
+    "temp_std",
+    "temp_skew",
+    "temp_kurt",
+    "temp_slope",
+    "corr_et",
+    "lag_et",
+    "pwr_et",
+    "interact"
+  ],
+  "label_names": {
+    "0": "Non-Stress",
+    "1": "Stress"
+  },
+  "threshold": 0.25
+}
